@@ -8,17 +8,19 @@
 </head>
 
 <body>
-    <form action="#" method="POST">
+    <form id="idform">
         <label for="provincia">Provincia:</label>
-        <select id="provincia" name="provincia" required>
-            <option value="" selected disabled>Selecciona una provincia</option>
+        <select id="provincia" name="provincia">
+            <option value="" selected>Select no seleccionado</option>
             <option value="Alicante">Alicante</option>
             <option value="Castellón">Castellón</option>
             <option value="Valencia">Valencia</option>
         </select>
 
         <label for="municipio">Municipio:</label>
-        <select id="municipio" name="municipio" disabled required></select>
+        <select id="municipio" name="municipio">
+            <option value="" selected>Select no seleccionado</option>
+        </select>
 
         <button type="submit">Enviar</button>
     </form>
