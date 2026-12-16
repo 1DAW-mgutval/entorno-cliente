@@ -12,4 +12,17 @@
 
     sessionStorage.setItem('color', 'beige');
     sessionStorage.setItem('tamano', 'medio');
+
+    let miArray = [
+        'nombre1',
+        'nombre2',
+        'nombre3'
+    ];
+
+    localStorage.setItem('nombres', JSON.stringify(miArray));
+    let datosRecuperados = JSON.parse(localStorage.getItem('nombres'));
+    console.log(datosRecuperados[0]);
+
+    localStorage.setItem('number', 10+1);
+    console.log(localStorage.getItem('number')+1);
 }

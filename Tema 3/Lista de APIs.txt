@@ -1,0 +1,12 @@
+Tienda online: https://fakestoreapi.com/
+
+Otra tienda online: https://dummyjson.com/
+
+Otra (2) tienda online: https://fakeapi.platzi.com/
+
+Marvel: https://developer.marvel.com/
+
+PokeAPI: https://pokeapi.co/
+
+OpenWeatherMap: https://openweathermap.org/api
+
