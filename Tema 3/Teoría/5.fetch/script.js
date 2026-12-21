@@ -2,7 +2,7 @@
 {
     let misDatos = '';
     let miParrafo = document.querySelector('.parrafo')
-    // fetch('./recursos/texto.txt')
+    // fetch('../recursos/texto.txt')
     // .then(respuesta => {
     //         let miTexto = respuesta.text();
     //         return miTexto;
@@ -19,13 +19,13 @@
     // }, 1000);
 
     // Versión corta
-    // fetch('recursos/texto.txt')
+    // fetch('../recursos/texto.txt')
     // .then(respuesta => respuesta.text())
     // .then(console.log)
 
     // fetch a una foto
     let imagen = document.querySelector('.imagen');
-    // fetch('./recursos/images.jpg')
+    // fetch('../recursos/images.jpg')
     // .then(respuesta => respuesta.blob())
     // .then(respuesta => imagen.setAttribute('src', URL.createObjectURL(respuesta)))
     // .catch(() => console.error('No amo a joseda'))
